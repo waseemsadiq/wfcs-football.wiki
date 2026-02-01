@@ -15,7 +15,7 @@ Each season shows:
 
 ## Creating a New Season
 
-1. From the Seasons page, click **Add New Season**.
+1. From the Seasons page, click **+ Create Season**.
 2. Enter a **Season ID** in the format `YYYY-YY` (for example, `2025-26` for the 2025-2026 season). This must be unique.
 3. Enter a **Season Name** (for example, "2025-2026 Season").
 4. Set the **Start Date** (the first day of your season).

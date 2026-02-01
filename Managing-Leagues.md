@@ -15,7 +15,7 @@ Each league shows:
 
 ## Creating a New League
 
-1. From the Leagues page, click **Add New League**.
+1. From the Leagues page, click **+ Create League**.
 2. Enter the **League Name**.
 3. Select the **Season** this league belongs to.
 4. Select at least 2 **Teams** that will participate. Hold Ctrl (or Cmd on Mac) to select multiple teams.

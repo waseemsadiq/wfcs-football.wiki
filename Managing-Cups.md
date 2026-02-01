@@ -16,7 +16,7 @@ Each cup shows:
 
 ## Creating a New Cup
 
-1. From the Cups page, click **Add New Cup**.
+1. From the Cups page, click **+ Create Cup**.
 2. Enter the **Cup Name**.
 3. Select the **Season** this cup belongs to.
 4. Select at least 2 **Teams** that will participate. Hold Ctrl (or Cmd on Mac) to select multiple teams.
