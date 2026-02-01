@@ -1,3 +1,5 @@
+# Managing Fixtures
+
 Fixtures are the individual matches in your leagues and cups. Once you've created a league or cup, the system automatically generates all the fixtures. You then record the results as matches are played.
 
 ## Viewing Fixtures

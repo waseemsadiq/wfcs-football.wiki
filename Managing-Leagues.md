@@ -1,3 +1,5 @@
+# Managing Leagues
+
 Leagues are round-robin competitions where every team plays every other team. The app automatically generates all the fixtures based on how frequently you want matches to occur.
 
 ## Viewing All Leagues

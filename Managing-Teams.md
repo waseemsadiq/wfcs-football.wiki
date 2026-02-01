@@ -1,3 +1,5 @@
+# Managing Teams
+
 Teams represent the clubs participating in your competitions. For each team, you can store a contact person, email address, team colour, and a list of players.
 
 ## Viewing All Teams

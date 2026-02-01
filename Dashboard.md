@@ -1,3 +1,5 @@
+# Dashboard
+
 The dashboard is your at-a-glance overview of your football competitions. It shows you what's currently active and upcoming fixtures so you can stay on top of your schedule.
 
 ## What's on the Dashboard

@@ -1,3 +1,5 @@
+# Managing Seasons
+
 A season is a time period that groups your leagues and cups together. You might run one season per football year, and you can manage multiple seasons in the system.
 
 ## Viewing All Seasons

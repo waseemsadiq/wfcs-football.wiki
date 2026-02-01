@@ -1,3 +1,5 @@
+# Managing Cups
+
 Cups are single-elimination competitions where teams compete in knockout rounds. The system automatically creates a bracket and advances winners to the next round.
 
 ## Viewing All Cups
