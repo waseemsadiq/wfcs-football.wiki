@@ -19,9 +19,7 @@ Each league shows:
 4. Select at least 2 **Teams** that will participate. Hold Ctrl (or Cmd on Mac) to select multiple teams.
 5. Set the **Start Date** for the first fixtures.
 6. Choose the **Match Frequency** (how often matches occur):
-   - Daily
    - Weekly
-   - Biweekly
    - Fortnightly
    - Monthly
 7. Set the **Match Time** in 24-hour format (for example, `19:00` for 7 PM).
