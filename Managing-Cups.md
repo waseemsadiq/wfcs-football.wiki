@@ -20,9 +20,7 @@ Each cup shows:
 4. Select at least 2 **Teams** that will participate. Hold Ctrl (or Cmd on Mac) to select multiple teams.
 5. Optionally set a **Start Date** for the competition.
 6. Choose the **Match Frequency** (how often matches occur):
-   - Daily
    - Weekly
-   - Biweekly
    - Fortnightly
    - Monthly
 7. Set the **Match Time** in 24-hour format (for example, `15:00` for 3 PM).
