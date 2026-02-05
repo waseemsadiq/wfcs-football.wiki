@@ -1,46 +1,65 @@
-# Admin Documentation
+# WFCS Football Admin Guide
 
-Welcome to the WFCS Football App admin documentation. This guide will help you manage your football competitions.
+Welcome to the WFCS Football admin area. This guide shows you where everything is and how to manage your football competitions.
 
 ## What You Can Do
 
-This app allows you to manage your football seasons, leagues, cups, teams, and fixtures all in one place. Whether you're running a single league or multiple competitions across different seasons, you'll find everything you need in the admin panel.
+WFCS Football allows you to:
 
-## Getting Started
+- Create and manage football seasons
+- Organise league competitions with automatic fixture generation
+- Run knockout cup tournaments with bracket-style fixtures
+- Manage teams and player rosters
+- Record match results, scorers, and cards
+- Track league standings automatically
+- Publish fixtures and results to your website
 
-You'll need to log in with your admin password to access the system. Once logged in, you'll see the main navigation menu at the top of the page.
+## Quick Start
 
-### Main Sections
+1. **Create a Season**: Navigate to Admin > Seasons and create your first season. Set it as active.
+2. **Add Teams**: Navigate to Admin > Teams and add at least two teams.
+3. **Create Competitions**: Set up leagues or cups in your active season.
+4. **Generate Fixtures**: WFCS Football automatically creates fixture schedules.
+5. **Record Results**: Enter match scores as games are played.
 
-- **[Dashboard](dashboard.md)**: Overview of your active season and upcoming fixtures
-- **[Teams](teams.md)**: Add and manage your teams and their player lists
-- **[Seasons](seasons.md)**: Create and manage different football seasons
-- **[Leagues](leagues.md)**: Set up league competitions with automatic fixture generation
-- **[Cups](cups.md)**: Create cup competitions with single-elimination brackets
-- **[Fixtures](fixtures.md)**: Record match results and manage fixture details
+## Documentation Sections
 
-## Typical Workflow
+### [Getting Started](getting-started.md)
+How to log in and understand the dashboard.
 
-1. **Create a Season** first (e.g., "2025-2026")
-2. **Add Your Teams** to the system
-3. **Create a League or Cup** and select which teams participate
-4. **Record Results** as matches are played
-5. **View Standings** to track progress
+### [Managing Seasons](seasons.md)
+Create seasons, set the active season, and organise your football calendar.
 
-## Key Concepts
+### [Managing Teams](teams.md)
+Add teams, set team colours, manage player rosters, and contact information.
 
-### Seasons
-A season is a time period that groups your competitions together. You might run one season per football year (e.g., August to May), and the system allows you to set one season as active at a time.
+### [Managing Leagues](leagues.md)
+Create league competitions, generate fixtures, and edit league settings.
 
-### Leagues
-Leagues are round-robin competitions where every team plays every other team. The app automatically generates all the fixtures based on how frequently you want matches to occur.
+### [Managing Cups](cups.md)
+Create knockout tournaments, manage bracket draws, and schedule rounds.
 
-### Cups
-Cups are single-elimination competitions with knockout rounds. Teams are randomly seeded, and the system automatically advances winners to the next round.
+### [Managing Fixtures](fixtures.md)
+Record match results, enter scorers and cards, reschedule fixtures, and regenerate schedules.
 
-### Teams
-Teams represent the clubs participating in your competitions. You can store contact information and player names for each team.
+### [Field Reference](field-reference.md)
+Complete reference for every input field in the admin area.
 
 ## Getting Help
 
-Each page in this documentation covers a specific task. Use the navigation to find what you need.
+If you encounter issues or have questions:
+
+- Check the relevant section in this documentation
+- Review the [Field Reference](field-reference.md) for specific input explanations
+- Contact your system administrator
+
+## Browser Requirements
+
+WFCS Football works best in modern web browsers:
+
+- Chrome 90+
+- Firefox 88+
+- Safari 14+
+- Edge 90+
+
+JavaScript must be enabled for the dashboard and fixture management features.
