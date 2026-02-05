@@ -50,12 +50,12 @@ Click any competition name to view its details and standings.
 The main navigation menu appears at the top of every admin page:
 
 - **Dashboard**: Return to the main dashboard
-- **Seasons**: Manage your football seasons
 - **Teams**: Add and edit teams
+- **Seasons**: Manage your football seasons
 - **Leagues**: Create and manage league competitions
 - **Cups**: Create and manage cup tournaments
-- **View Site**: Preview the public-facing website
-- **Log out**: Sign out of the admin area
+- **Theme Toggle**: Switch between light and dark modes
+- **Log out**: Sign out of the admin area (open lock icon)
 
 ## Your First Season
 
