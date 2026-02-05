@@ -335,4 +335,4 @@ After managing fixtures:
 - Monitor upcoming fixtures on the dashboard
 - Publish results to the public website
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).

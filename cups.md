@@ -337,8 +337,8 @@ Total rounds: 3 (Round 1 with byes, Semi-Finals, Final)
 
 After creating a cup:
 
-- [Manage fixtures](fixtures.md) to enter results
+- [Manage fixtures](fixtures) to enter results
 - View the bracket on the public website
 - Create additional cups for different tournaments or seasons
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).

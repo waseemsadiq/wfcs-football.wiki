@@ -135,8 +135,8 @@ Keep the active season up to date. The active season determines what appears on 
 
 After creating a season:
 
-- [Add teams](teams.md) to participate in competitions
-- [Create leagues](leagues.md) for round-robin competitions
-- [Create cups](cups.md) for knockout tournaments
+- [Add teams](teams) to participate in competitions
+- [Create leagues](leagues) for round-robin competitions
+- [Create cups](cups) for knockout tournaments
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).

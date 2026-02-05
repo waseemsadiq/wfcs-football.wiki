@@ -24,25 +24,25 @@ WFCS Football allows you to:
 
 ## Documentation Sections
 
-### [Getting Started](getting-started.md)
+### [Getting Started](getting-started)
 How to log in and understand the dashboard.
 
-### [Managing Seasons](seasons.md)
+### [Managing Seasons](seasons)
 Create seasons, set the active season, and organise your football calendar.
 
-### [Managing Teams](teams.md)
+### [Managing Teams](teams)
 Add teams, set team colours, manage player rosters, and contact information.
 
-### [Managing Leagues](leagues.md)
+### [Managing Leagues](leagues)
 Create league competitions, generate fixtures, and edit league settings.
 
-### [Managing Cups](cups.md)
+### [Managing Cups](cups)
 Create knockout tournaments, manage bracket draws, and schedule rounds.
 
-### [Managing Fixtures](fixtures.md)
+### [Managing Fixtures](fixtures)
 Record match results, enter scorers and cards, reschedule fixtures, and regenerate schedules.
 
-### [Field Reference](field-reference.md)
+### [Field Reference](field-reference)
 Complete reference for every input field in the admin area.
 
 ## Getting Help
@@ -50,7 +50,7 @@ Complete reference for every input field in the admin area.
 If you encounter issues or have questions:
 
 - Check the relevant section in this documentation
-- Review the [Field Reference](field-reference.md) for specific input explanations
+- Review the [Field Reference](field-reference) for specific input explanations
 - Contact your system administrator
 
 ## Browser Requirements

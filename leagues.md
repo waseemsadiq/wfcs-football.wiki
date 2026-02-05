@@ -154,7 +154,7 @@ The league table updates automatically when you enter match results.
 
 From the league detail page, click **Manage Fixtures** to access the fixtures screen.
 
-Learn more about [managing fixtures](fixtures.md).
+Learn more about [managing fixtures](fixtures).
 
 ## Regenerating Fixtures
 
@@ -273,8 +273,8 @@ The schedule spreads fixtures evenly so no team plays multiple matches on the sa
 
 After creating a league:
 
-- [Manage fixtures](fixtures.md) to enter results
+- [Manage fixtures](fixtures) to enter results
 - View the league table on the public website
 - Create additional leagues for different divisions or seasons
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).

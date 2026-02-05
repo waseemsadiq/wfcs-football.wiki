@@ -211,8 +211,8 @@ Teams must exist before you can create competitions. Create all your teams first
 
 After adding teams:
 
-- [Create a league](leagues.md) with your teams
-- [Create a cup](cups.md) tournament
-- [Manage fixtures](fixtures.md) for team matches
+- [Create a league](leagues) with your teams
+- [Create a cup](cups) tournament
+- [Manage fixtures](fixtures) for team matches
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).

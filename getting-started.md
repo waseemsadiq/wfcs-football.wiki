@@ -70,7 +70,7 @@ To get started with WFCS Football:
 
 With an active season created, you can now add teams and competitions.
 
-Learn more about [managing seasons](seasons.md).
+Learn more about [managing seasons](seasons).
 
 ## Adding Teams
 
@@ -85,7 +85,7 @@ Before creating competitions, add at least two teams:
 
 Repeat this process to add more teams.
 
-Learn more about [managing teams](teams.md).
+Learn more about [managing teams](teams).
 
 ## Creating Your First Competition
 
@@ -109,7 +109,7 @@ With teams added, you can create a league or cup:
 
 WFCS Football automatically generates fixtures when you create a competition.
 
-Learn more about [managing leagues](leagues.md) and [managing cups](cups.md).
+Learn more about [managing leagues](leagues) and [managing cups](cups).
 
 ## Next Steps
 
@@ -132,4 +132,4 @@ If you forget your admin password, you cannot reset it from the login screen. Yo
 
 You can use the included `generate_password.php` utility to create a new hash.
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).

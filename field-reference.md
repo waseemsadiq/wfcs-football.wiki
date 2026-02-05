@@ -431,4 +431,4 @@ Some fields update dynamically:
 - **Colour value**: Updates as you select colours from the picker or quick pick
 - **Selected colour chip**: Highlights when you select a quick pick colour
 
-Return to the [admin guide index](index.md).
+Return to the [admin guide index](Home).
